@@ -118,8 +118,10 @@ Four approaches compared on 10,032 tweets, with a dashboard that explains each p
 [Report](https://github.com/ChitraVKumar/twitter-sentiment-analysis/blob/main/REPORT.md)
 > `Python` · `scikit-learn` · `NLTK` · `Streamlit`
 
-### 🎓 TutorLens: Student Progress Reports
+### 🎓 [TutorLens: Student Progress Reports](https://github.com/ChitraVKumar/student-performance-tracker)
 Turns a tutor's test scores into a web dashboard and a progress report for each student's parents. Built on simulated data for 12 students.
+
+[Report](https://github.com/ChitraVKumar/student-performance-tracker/blob/main/REPORT.md)
 > `Excel` · `SQL` · `Python` · `JavaScript`
 
 <br/>
