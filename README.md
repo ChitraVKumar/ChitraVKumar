@@ -89,13 +89,13 @@
 ## 🚀 Featured Projects
 
 ### 📊 [E-commerce Sales Dashboard](https://github.com/ChitraVKumar/-ecommerce-sales-dashboard)
-A store sells $2.3 million of goods and keeps only $286,000. **Discounts above 20% lost $135K**, and the dashboard lets you test a discount limit.
+A store sells $2.3 million of goods and keeps only $286,000. **Discounts above 20% lost $135K**, and the dashboard lets you test a discount limit. Sample data about a fictional retailer.
 
 [Report](https://github.com/ChitraVKumar/-ecommerce-sales-dashboard/blob/main/REPORT.md) · [Live dashboard](https://chitravkumar.github.io/-ecommerce-sales-dashboard/)
 > `Python` · `pandas` · `HTML` · `CSS` · `JavaScript`
 
 ### 📉 [Telco Customer Churn](https://github.com/ChitraVKumar/telco-customer-churn)
-Who leaves a telecom company, and who should be called first? **The riskiest 20% of customers include 51% of those who leave**, on customers the model had not seen.
+Who leaves a telecom company, and who should be called first? **The riskiest 20% of customers include 51% of those who leave**, on customers the model had not seen. IBM sample data about a fictional company.
 
 [Report](https://github.com/ChitraVKumar/telco-customer-churn/blob/main/REPORT.md)
 > `SQL` · `Python` · `Power BI` · `DAX` · `scikit-learn`
