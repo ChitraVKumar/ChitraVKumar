@@ -14,7 +14,7 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=ChitraVKumar&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
   &nbsp;
-  <a href="https://my-portfolio-dusky-ten-38.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-4338CA?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://chitravkumar.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-4338CA?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/codewithchitra/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://twitter.com/chitra31224557" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white" alt="Twitter" /></a>
   <a href="https://instagram.com/kilter.clicks" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
